@@ -1,0 +1,1 @@
+no funcione correctamente validar la nueva posicion apra moverse
